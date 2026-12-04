@@ -124,32 +124,35 @@
             <h2>Филтър</h2>
             <section class="filter-category">
               <label for="type">Категория</label>
-              <select name="type" id="type">
+              <select name="type" id="category">
+                <option value="all">Всички</option>
                 <option value="coupe">Купе</option>
-                <option value="coupe">Седан</option>
-                <option value="coupe">Комби</option>
-                <option value="coupe">Джип</option>
+                <option value="sedan">Седан</option>
+                <option value="avant">Комби</option>
+                <option value="jeep">Джип</option>
               </select>
             </section>
             <section class="filter-category">
-              <label for="type">Двигател</label>
-              <select name="type" id="type">
-                <option value="coupe">Бензин</option>
-                <option value="coupe">Дизел</option>
-                <option value="coupe">Хибрид</option>
-                <option value="coupe">Електрически</option>
-              </select>
-            </section>
-            <section class="filter-category">
-              <label for="volume" class="value">10 000€</label>
+              <label for="volume">Цена от</label>
+              <p id="valueForMinPrice">10 000€</p>
               <input
                 type="range"
-                id="volume"
+                id="minPrice"
                 name="volume"
                 min="10000"
-                max="500000"
+                max="300000"
+                value="0"
               />
-              <label for="volume">Цена</label>
+              <label for="volume">Цена до</label>
+              <p id="valueForMaxPrice">10 000€</p>
+              <input
+                type="range"
+                id="maxPrice"
+                name="volume"
+                min="10000"
+                max="300000"
+                value="300000"
+              />
             </section>
           </div>
           <div class="cars">
@@ -179,13 +182,13 @@
                 <img src="img/1-18.webp" class="car-img" alt="" />
               </div>
               <div class="car-spec">
-                <h4 class="car-name">BMW M4 Competition</h4>
+                <h4 class="car-name">Mercedes-Benz GLA 63</h4>
                 <div class="main-spec">
                   <p class="car-yeas">2023</p>
                   <p>•</p>
                   <p class="car-mileage">2000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Купе</p>
+                    <p class="car-type">Джип</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -200,13 +203,13 @@
                 />
               </div>
               <div class="car-spec">
-                <h4 class="car-name">BMW M4 Competition</h4>
+                <h4 class="car-name">BMW 850</h4>
                 <div class="main-spec">
                   <p class="car-yeas">2023</p>
                   <p>•</p>
                   <p class="car-mileage">2000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Купе</p>
+                    <p class="car-type">Седан</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -217,7 +220,7 @@
                 <img src="img/840d_2021.jpg" class="car-img" alt="" />
               </div>
               <div class="car-spec">
-                <h4 class="car-name">BMW M4 Competition</h4>
+                <h4 class="car-name">BMW M8 Competition</h4>
                 <div class="main-spec">
                   <p class="car-yeas">2023</p>
                   <p>•</p>
@@ -316,11 +319,11 @@
               <div class="car-spec">
                 <h4 class="car-name">Mercedes-Benz S63 AMG</h4>
                 <div class="main-spec">
-                  <p class="car-yeas">2025</p>
+                  <p class="car-yeas">2021</p>
                   <p>•</p>
                   <p class="car-mileage">10000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Седан</p>
+                    <p class="car-type">Купе</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -371,7 +374,7 @@
                   <p>•</p>
                   <p class="car-mileage">30000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Купе</p>
+                    <p class="car-type">Седан</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -416,13 +419,13 @@
                 <img src="img/images.jpg" class="car-img" alt="" />
               </div>
               <div class="car-spec">
-                <h4 class="car-name">Ford Mustang Shelby</h4>
+                <h4 class="car-name">Audi RS3</h4>
                 <div class="main-spec">
                   <p class="car-yeas">2021</p>
                   <p>•</p>
                   <p class="car-mileage">10000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Купе</p>
+                    <p class="car-type">Седан</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -439,7 +442,7 @@
                   <p>•</p>
                   <p class="car-mileage">10000km</p>
                   <div class="car-type-container">
-                    <p class="car-type">Купе</p>
+                    <p class="car-type">Седан</p>
                   </div>
                 </div>
                 <h5 class="car-price">98 000€</h5>
@@ -636,26 +639,11 @@
                 <h5 class="car-price">98 000€</h5>
               </div>
             </div>
-            <div class="car-card">
-              <div class="img-container">
-                <img src="img/x6m.jpg" class="car-img" alt="" />
-              </div>
-              <div class="car-spec">
-                <h4 class="car-name">BMW X6M</h4>
-                <div class="main-spec">
-                  <p class="car-yeas">2025</p>
-                  <p>•</p>
-                  <p class="car-mileage">10000km</p>
-                  <div class="car-type-container">
-                    <p class="car-type">Джип</p>
-                  </div>
-                </div>
-                <h5 class="car-price">98 000€</h5>
-              </div>
-            </div>
           </div>
         </section>
       </section>
     </section>
   </body>
+  <script src="index.js"></script>
+  <script src="prices.js"></script>
 </html>
